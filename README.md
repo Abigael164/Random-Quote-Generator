@@ -18,5 +18,3 @@ A simple React project that displays a random motivational or inspirational quot
 - *HTML & CSS*
 
 ---
-
-## 📂 Project Structure
