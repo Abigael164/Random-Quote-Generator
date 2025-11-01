@@ -14,7 +14,7 @@ A simple React project that displays a random motivational or inspirational quot
 
 ##  Technologies Used
 - *React* (useState, useEffect)  
-- *JavaScript (ES6+)*  
+- *JavaScript *  
 - *HTML & CSS*
 
 ---
